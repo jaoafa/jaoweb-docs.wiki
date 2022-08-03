@@ -1,4 +1,4 @@
 Welcome to the jaoweb-docs wiki!
 
-- [プルリクエストの作成について](/create-pr)
-- [レビュー方針](/review-policy)
+- [プルリクエストの作成について]([プルリクエストの作成について](https://github.com/create-pr))
+- [レビューについて](レビューについて)
